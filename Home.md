@@ -6,7 +6,7 @@
 Git自体の学習は[「Git導入の手引き」](https://github.com/hiroki-mas-med/classify-image/wiki/Git%E5%B0%8E%E5%85%A5%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D)を参照してください。
 
 ## Wikiについて
-　このページを含め、Wikiの全てのページは右上の`Edit`ボタンから誰でも編集出来ます。
+　このページを含め、Wikiの全てのページは右上の`Edit`ボタンから編集出来ます。
 編集を行うと、Edit中のページから見える`Page History`に[変更履歴](https://github.com/hiroki-mas-med/classify-image/wiki/_history)が残ります。
 自動的にバックアップが取れているため、万一ページの構造を壊してしまっても復旧は可能です。
 
