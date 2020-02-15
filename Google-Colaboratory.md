@@ -1,12 +1,12 @@
 # Colab上でコードを実行する
 
 ## Google Driveのマウント
-①google Driveをマウントする。
+1. Google Driveをマウントする。
 ```shell
 from google.colab import drive 
 drive.mount('/content/drive')
 ```
-②Drive上のフォルダに移動する。
+2. Drive上のフォルダに移動する。
 ```shell
 %cd drive/My Drive/（任意のフォルダ）
 ```
@@ -21,7 +21,8 @@ drive.mount('/content/drive')
 ```jupyter
 !python main.py
 ```
-を実行
+を実行  
+> cf. [IPython における「%run hoge.py」と「!python hoge.py」の違い](https://qiita.com/2-propanol/items/f6f63c3f20981df2c844)
 
 
 ## Colab特有のルール、インフラ整備
